@@ -1,9 +1,18 @@
 <script lang="ts">
-  console.log("Hello Tauri!");
+  let url = $state<string>("")
 </script>
 
 <div class="container">
   <p>Hello from Carnyx Native!</p>
+  <input
+    type='text'
+    bind:value={url}
+  >
+  <button
+    onclick={() => {
+      console.log(`I was pressed: ${url}`)
+    }}
+  >Click me!</button>
 </div>
 
 <style>

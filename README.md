@@ -9,4 +9,6 @@ This template should help get you started developing with Tauri, SvelteKit and T
 ## To Use
 
 - Add `keystore.properties`
-- Add yt-dlp executable
+- Add yt-dlp executables
+    - yt-dlp_x86_64-unknown-linux-gnu-armv7-linux-androideabi
+    - yt-dlp_x86_64-unknown-linux-gnu-aarch64-linux-android
