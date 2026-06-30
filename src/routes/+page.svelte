@@ -3,7 +3,7 @@
 </script>
 
 <div class="container">
-  <p>Hello from Carnyx Native!</p>
+  <p class="text-red-500">Hello from Carnyx Native</p>
   <input
     type='text'
     bind:value={url}
@@ -12,7 +12,7 @@
     onclick={() => {
       console.log(`I was pressed: ${url}`)
     }}
-  >Click me!</button>
+  >Click me now!</button>
 </div>
 
 <style>
@@ -24,10 +24,5 @@
   justify-content: center;
   text-align: center;
   background-color: black;
-}
-
-p {
-  font-size: 24px;
-  color: white;
 }
 </style>
